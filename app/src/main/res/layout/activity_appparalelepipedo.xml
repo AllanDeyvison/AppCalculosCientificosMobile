@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Appparalelepipedo">
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="298dp"
+        android:layout_height="59dp"
+        android:layout_marginTop="70dp"
+        android:text="Paralelepípedo"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/edtvComprimento"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/textresultP6"
+        android:layout_width="317dp"
+        android:layout_height="53dp"
+        android:layout_marginTop="43dp"
+        android:text="Resultado"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnResultF6" />
+
+    <EditText
+        android:id="@+id/edtvComprimento"
+        android:layout_width="235dp"
+        android:layout_height="51dp"
+        android:layout_marginStart="109dp"
+        android:layout_marginTop="81dp"
+        android:layout_marginEnd="93dp"
+        android:layout_marginBottom="24dp"
+        android:ems="10"
+        android:hint="Comprimento"
+        android:inputType="numberDecimal"
+        app:layout_constraintBottom_toTopOf="@+id/edtvLargura"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView" />
+
+    <EditText
+        android:id="@+id/edtvLargura"
+        android:layout_width="233dp"
+        android:layout_height="47dp"
+        android:layout_marginStart="109dp"
+        android:layout_marginEnd="93dp"
+        android:layout_marginBottom="24dp"
+        android:ems="10"
+        android:hint="Largura"
+        android:inputType="numberDecimal"
+        app:layout_constraintBottom_toTopOf="@+id/edtvAltura"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/edtvComprimento" />
+
+    <EditText
+        android:id="@+id/edtvAltura"
+        android:layout_width="231dp"
+        android:layout_height="55dp"
+        android:layout_marginStart="109dp"
+        android:layout_marginEnd="93dp"
+        android:ems="10"
+        android:hint="Altura"
+        android:inputType="numberDecimal"
+        app:layout_constraintBottom_toTopOf="@+id/btnResultF6"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/edtvLargura" />
+
+    <Button
+        android:id="@+id/btnResultF6"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="79dp"
+        android:backgroundTint="#F44336"
+        android:text="OK"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/edtvAltura" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
